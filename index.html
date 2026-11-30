@@ -82,7 +82,19 @@
       <figure id="problemFigure" class="problemFigure"><img id="problemImage" src="images/den1-001-y-delta.svg" width="900" height="590" loading="eager" alt="Y結線とΔ結線を並べた変換回路図"><figcaption>Y結線からΔ結線への変換</figcaption></figure>
       <div id="answerArea" class="answer hidden">
         <div class="divider"></div>
-        <p class="answerLabel">正答</p><h3 id="answerText"></h3>
+        <p class="answerLabel" id="answerLabel">正答</p><h3 id="answerText"></h3>
+        <section id="methodArea" class="methodArea hidden" aria-label="解法の3ステップ">
+          <p class="answerLabel">解法の手順</p>
+          <ol class="methodSteps">
+            <li><span class="methodStepTag">STEP 1</span><span id="methodStep1"></span></li>
+            <li><span class="methodStepTag">STEP 2</span><span id="methodStep2"></span></li>
+            <li><span class="methodStepTag">STEP 3</span><span id="methodStep3"></span></li>
+          </ol>
+          <p class="answerLabel">到達する公式</p>
+          <div id="methodFormula" class="methodFormula"></div>
+          <p id="methodConditions" class="methodConditions"></p>
+        </section>
+        <p id="methodExplanationLabel" class="visuallyHidden hidden">解説</p>
         <p id="explanationText"></p>
         <p class="point" id="pointText"></p>
          <p id="sourceText" class="sourceText"></p>
