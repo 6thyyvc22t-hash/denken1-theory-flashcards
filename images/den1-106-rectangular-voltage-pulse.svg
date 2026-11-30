@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="有限幅の矩形パルス電圧"><title>有限幅の矩形パルス電圧</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">有限幅の矩形パルス電圧</text>
+<path d="M126 278H648 M126 278V72" fill="none" stroke="#243e59" stroke-width="3.5"/>
+<path d="M126 278V132H422V278H639" stroke="#286ca7" stroke-width="4" fill="none"/>
+<path d="M422 126V299" stroke="#a7b9cd" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="88" y="138">E₀</text><text x="410" y="317">a</text><text x="104" y="303">0</text><text x="641" y="297">t</text><text x="144" y="83">e(t)</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">t＜0 は0、0≦t＜aはE₀、t≧aは0</text></g></svg>
