@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="バイポーラトランジスタの電流"><title>バイポーラトランジスタの電流</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">バイポーラトランジスタの電流</text>
+<rect x="280" y="95" width="190" height="198" rx="10" fill="#dcecf7" stroke="#243e59" stroke-width="3"/>
+<text x="375" y="151" text-anchor="middle" font-size="23">BJT</text><text x="375" y="181" text-anchor="middle">順方向能動領域</text>
+<path d="M155 195H280 M375 66V95 M375 293V335" stroke="#243e59" stroke-width="3.5"/>
+<path d="M182 167H260 M346 90V72" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/>
+<text x="187" y="156">IB</text><text x="387" y="82">IC</text><text x="117" y="213">ベース</text><text x="402" y="62">コレクタ</text><text x="389" y="335">エミッタ</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">直流電流増幅率 β を使う</text></g></svg>
