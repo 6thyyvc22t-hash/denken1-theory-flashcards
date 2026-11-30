@@ -2,7 +2,7 @@
 <path d="M116 140H185 M247 140H295 M362 140H420 M562 140H620V269H116V140" stroke="#243953" stroke-width="3.5" fill="none"/>
 <rect x="185" y="126" width="62" height="28" rx="3" fill="#e9f2fb" stroke="#243953" stroke-width="3"/>
 <text x="202" y="110">R</text>
-<path d="M295 140V125 M362 140V125 M295 125H362 M295 155H362" fill="none" stroke="#243953" stroke-width="3"/>
+<path d="M295 140H310 M347 140H362 M310 110V170 M347 110V170" fill="none" stroke="#243953" stroke-width="3"/>
 <text x="319" y="110">C</text>
 <path d="M420 140C429 107 440 107 450 140 C460 107 471 107 481 140 C491 107 502 107 512 140 C522 107 533 107 543 140" fill="none" stroke="#243953" stroke-width="3"/>
 <text x="481" y="102">L</text>
