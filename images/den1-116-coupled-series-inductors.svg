@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="磁気結合した2つの直列コイル"><title>磁気結合した2つの直列コイル</title><desc>問題に必要な構造と記号のみ。答えの式は記載していない。</desc><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#2868a1"/></marker></defs><rect x="1" y="1" width="758" height="378" rx="17" fill="#fff" stroke="#d3e2ed" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" font-size="19" fill="#263e55"><text x="24" y="39" font-size="23" font-weight="bold">磁気結合した2つの直列コイル</text>
+<path d="M77 201H167" stroke="#263e55" stroke-width="3.5"/>
+<path d="M167 201 C176 161 194 161 204 201 M204 201 C213 161 231 161 241 201 M241 201 C250 161 268 161 278 201 M278 201 C287 161 305 161 315 201" fill="none" stroke="#263e55" stroke-width="3"/>
+<path d="M315 201H387" stroke="#263e55" stroke-width="3.5"/>
+<path d="M387 201 C396 161 414 161 424 201 M424 201 C433 161 451 161 461 201 M461 201 C470 161 488 161 498 201 M498 201 C507 161 525 161 535 201" fill="none" stroke="#263e55" stroke-width="3"/>
+<path d="M535 201H658" stroke="#263e55" stroke-width="3.5"/>
+<circle cx="171" cy="201" r="6" fill="#b9653b"/><circle cx="391" cy="201" r="6" fill="#b9653b"/>
+<path d="M97 145H155" stroke="#2868a1" stroke-width="3" marker-end="url(#arrow)"/><text x="102" y="130">i</text>
+<path d="M293 108Q352 66 407 108" stroke="#2868a1" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="338" y="84">M</text><text x="224" y="236">L₁</text><text x="444" y="236">L₂</text>
+<text x="169" y="284">●：極性を表すドット記号</text>
+<text x="24" y="350" fill="#607589" font-size="16">加極・減極はドットと電流方向の組合せで判断</text></g></svg>
