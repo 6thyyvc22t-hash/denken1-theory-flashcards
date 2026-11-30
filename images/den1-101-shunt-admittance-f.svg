@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="並列アドミタンス Y の二端子対回路"><title>並列アドミタンス Y の二端子対回路</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">並列アドミタンス Y の二端子対回路</text>
+<path d="M132 120H620 M132 269H620 M375 120V167 M375 226V269" fill="none" stroke="#243e59" stroke-width="3.5"/>
+<rect x="358" y="167" width="34" height="59" rx="3" fill="#dcecf7" stroke="#243e59" stroke-width="3"/>
+<text x="405" y="202">Y</text>
+<path d="M155 79H234 M514 79H597" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/>
+<text x="164" y="69">I₁</text><text x="538" y="69">I₂</text>
+<text x="84" y="192">V₁</text><text x="639" y="194">V₂</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">F行列は出力電流I₂を出力側へ流れる向きとする</text></g></svg>
