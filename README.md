@@ -1,10 +1,10 @@
 # 電験一種 理論｜図付きデジタル単語帳
 
-更新日：2026-11-30
+更新日：2026-12-01
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現在120問（`den1-001`〜`den1-120`））
+- **共通問題の正本**: `questions.json` （現在134問（`den1-001`〜`den1-134`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-全120問：`questions.json`、回路図・模式図：`images/` 内の82点のSVG（第7弾で6点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全134問：`questions.json`、回路図・模式図：`images/` 内の83点のSVG（ラプラス変換公式編で1点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -183,3 +183,18 @@ Firebase個人学習記録・メモや個人用問題差分は別ストレージ
 - Firebase認証・学習履歴・メモ・個人用問題変更および応用情報用単語帳は変更していない。
 
 実機Safariでの表示確認とオフライン・複数端末同期の確認は別途必要。
+
+## 2026-12-01｜ラプラス変換の公式カード14問を追加
+
+- 採用候補：**No.1、2、3、4、5、6、7、8、9、11、12、15、16、25**。
+- 新規ID：`den1-121` ～ `den1-134`（14問）。共通カード総数：**134問**。
+- カテゴリ：`過渡現象・ラプラス変換`。基本関数（9問）、s軸移動と時間遅れ（2問）、時間積分（1問）、2階微分（1問）、コイル初期電流の片側ラプラス変換（1問）。
+- すべての問題を正答・LaTeX数式・解説・収束条件・前提条件・試験対策ポイント・出典区分を持つ1問1論点形式で登録。
+- 出典区分：一般的な片側ラプラス変換に基づくAI再構成・補足問題で、参考書の過去問原題や年度・問番号への直接対応は未確認。
+- 公式上の関係：No.3はNo.1・2を含む一般式、No.11はNo.7・8のs軸シフト一般式。No.12は既存`den1-106`の矩形パルス公式に用いられる時間遅れの一般式。No.16は既存`den1-013`の微分公式の2階版。No.25は`den1-013`の初期値付きコイルへの応用。完全同一の正答を持つカードは追加していない。
+- No.25に解答の式を含めないSVG `images/den1-134-inductor-initial-current.svg` を新規追加。全画像数：**83点**。
+- `sw.js` のキャッシュ名を `denken1-theory-static-v12` に更新し、全134問と83枚の画像をオフライン学習対象に含める。
+- 旧120問（`den1-001`〜`den1-120`）はID・問題文・正答・解説・図参照まで改変せず保全し、`archivedCards` / `retiredIds` も変更なし。
+- 正誤履歴・メモ・個人用問題変更・Firebaseの同期先やセキュリティルール・応用情報用単語帳には書き込んでいない。
+
+**注意**：アプリの模擬DOMテストとデータ構造の検査はiPhone・iPad実機での表示・ログイン・同期・オフライン復旧テストを代替しない。
