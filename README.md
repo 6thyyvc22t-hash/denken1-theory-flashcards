@@ -4,7 +4,7 @@
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現在111問（`den1-001`〜`den1-111`））
+- **共通問題の正本**: `questions.json` （現在120問（`den1-001`〜`den1-120`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-全111問：`questions.json`、回路図・模式図：`images/` 内の76点のSVG（第6弾で15点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全120問：`questions.json`、回路図・模式図：`images/` 内の82点のSVG（第7弾で6点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -168,3 +168,18 @@ Firebase個人学習記録・メモや個人用問題差分は別ストレージ
 - 正誤履歴、メモ、個人の保管・問題変更などはFirebase / 端末の別領域に保持されるため、共通カードの追加時に変更していない。応用情報用リポジトリも変更なし。
 
 なお、動作テストは模擬DOMを用いたコード上の検証であり、iOSの実機表示・同期の確認は別途必要。
+
+## 2026-11-30　第7弾選択9問の登録
+
+- 採用候補番号：**No.1、2、6、7、8、9、14、16、20**。
+- 新規問題ID：`den1-112` ～ `den1-120`。共通カード総数：**120問**。
+- 以前の111問は問題文・正答・解説・ID・画像参照までそのまま保持。保管済み問題・退役済みIDの配列も変更なし。
+- 新規の解答なしSVG図は6枚。新規9問中6問に紐付け、共通画像は**82枚**。
+- `sw.js` のオフラインキャッシュを **denken1-theory-static-v11** へ更新し、全120問・画像82枚をキャッシュ対象に追加。
+- 正答・LaTeX・解説・成立条件・試験対策ポイント・出典と出典区分（`sourceType`）をカードごとに記録。
+- **資料関連2問**：書籍『第1章 電磁気』p28–29の誘電体分極関連の法則から再構成。No.2は原理の関連箇所を参照し、分極表面電荷密度の式を一般法則として補足。原題との一致は主張しない。
+- **一般公式補足7問**：No.6、7、8、9、14、16、20。出典年度・問番号は未確認。
+- **重複判断**：No.16は既存の二電源ミルマンの定理（`den1-083`）と数学的な関連を認めつつ、三相Y結線の浮遊中性点移動という別用途として登録。No.20は既存の微分ラプラス変換（`den1-013`）を初期電圧を持つコンデンサの等価回路へ応用した問題。
+- Firebase認証・学習履歴・メモ・個人用問題変更および応用情報用単語帳は変更していない。
+
+実機Safariでの表示確認とオフライン・複数端末同期の確認は別途必要。
