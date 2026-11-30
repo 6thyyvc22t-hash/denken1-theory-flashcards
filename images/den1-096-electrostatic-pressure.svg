@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="導体表面に作用する静電圧力"><title>導体表面に作用する静電圧力</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">導体表面に作用する静電圧力</text>
+<rect x="123" y="206" width="480" height="97" fill="#dcecf7" stroke="#243e59" stroke-width="3"/>
+<path d="M123 206H603" stroke="#243e59" stroke-width="5"/>
+<text x="193" y="229" text-anchor="middle" fill="#b65a42">+</text><path d="M193 195V105" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/><text x="276" y="229" text-anchor="middle" fill="#b65a42">+</text><path d="M276 195V105" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/><text x="359" y="229" text-anchor="middle" fill="#b65a42">+</text><path d="M359 195V105" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/><text x="442" y="229" text-anchor="middle" fill="#b65a42">+</text><path d="M442 195V105" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/><text x="525" y="229" text-anchor="middle" fill="#b65a42">+</text><path d="M525 195V105" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/>
+<text x="626" y="140">電界 E</text><text x="624" y="222">表面電荷密度 σ</text>
+<text x="330" y="267" text-anchor="middle">導体内部</text>
+<text x="124" y="81">外側の一様な誘電体 ε</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">静電平衡・電界は表面の法線方向</text></g></svg>
