@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="線路境界での入射波・反射波">
+<title>線路境界での入射波・反射波</title><desc>図は条件・記号のみを示し、解答は含まない</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#1660ac"/></marker>
+<pattern id="hatched" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#b5cfe4" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="718" height="358" rx="18" fill="white" stroke="#d9e5ef" stroke-width="2"/>
+<g fill="#1c3450" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="19">
+<text x="28" y="38" font-size="23" font-weight="700">線路境界での入射波・反射波</text><text x="28" y="338" fill="#526b81" font-size="16">境界点で電圧と電流の条件を適用</text>
+
+<rect x="58" y="124" width="304" height="130" rx="4" fill="#e9f4ff"/>
+<rect x="362" y="124" width="304" height="130" rx="4" fill="#f2f5ef"/>
+<path d="M362 105V274" stroke="#1c3450" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="173" y="173">線路 Z₁</text><text x="478" y="173">線路／負荷 Z₂</text>
+<path d="M137 202H338" stroke="#1660ac" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M336 237H135" stroke="#cb553b" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="186" y="198" fill="#1660ac">入射波</text>
+<text x="186" y="273" fill="#cb553b">反射波</text>
+<text x="358" y="296">境界</text>
+</g></svg>
