@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="三相の電流と残留電流"><title>三相の電流と残留電流</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">三相の電流と残留電流</text>
+<path d="M125 118H292 M125 192H292 M125 266H292" stroke="#243e59" stroke-width="3"/>
+<path d="M292 118V266 M292 192H501" stroke="#243e59" stroke-width="3"/>
+<path d="M155 118H238 M155 192H238 M155 266H238 M347 192H448" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/>
+<text x="172" y="105">Ia</text><text x="172" y="180">Ib</text><text x="172" y="254">Ic</text><text x="356" y="172">残留電流</text>
+<text x="512" y="196">共通の観測方向</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">フェーザの代数和として扱う</text></g></svg>
