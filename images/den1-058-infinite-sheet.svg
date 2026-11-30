@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" role="img" aria-labelledby="title desc">
+<title id="title">一様に帯電した無限平面と両側の電界</title><desc id="desc">問題の条件と記号のみを示す模式図。答えの式は含まない。</desc><defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#23649d"/></marker></defs>
+<rect x="1" y="1" width="798" height="388" rx="18" fill="white" stroke="#d9e7f2" stroke-width="2"/>
+<g fill="#203851" font-family="Arial,'Noto Sans JP',sans-serif" font-size="19"><text x="25" y="41" font-size="24" font-weight="700">一様に帯電した無限平面と両側の電界</text>
+<rect x="359" y="76" width="30" height="265" fill="#e6eff6" stroke="#203851" stroke-width="3"/>
+<text x="369" y="111" text-anchor="middle" fill="#bf6244" font-size="21">+</text><text x="369" y="161" text-anchor="middle" fill="#bf6244" font-size="21">+</text><text x="369" y="211" text-anchor="middle" fill="#bf6244" font-size="21">+</text><text x="369" y="261" text-anchor="middle" fill="#bf6244" font-size="21">+</text><text x="369" y="311" text-anchor="middle" fill="#bf6244" font-size="21">+</text>
+<path d="M340 120H181 M340 209H181 M340 299H181 M408 120H572 M408 209H572 M408 299H572" stroke="#23649d" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+<text x="300" y="68">面電荷密度 σ</text><text x="105" y="197">左側</text><text x="600" y="197">右側</text>
+<text x="24" y="362" fill="#516e84" font-size="15">平面は無限に広く、媒質の誘電率は ε</text></g></svg>
