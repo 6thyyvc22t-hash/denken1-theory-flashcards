@@ -4,7 +4,7 @@
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現在38問（`den1-001`〜`den1-038`））
+- **共通問題の正本**: `questions.json` （現在55問（`den1-001`〜`den1-055`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-全38問：`questions.json`、回路図・模式図：`images/` 内の24点のSVG（第2弾で11点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全55問：`questions.json`、回路図・模式図：`images/` 内の35点のSVG（第3弾で11点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -110,3 +110,18 @@ iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が
 - 既存の `den1-001`〜`den1-021`、退役ID、保管中問題、個人の学習記録・メモ、Firebaseの個人用データは変更していない
 
 **出典について**：第1章「電磁気」、第2章「電気回路」、第4章「電気・電子計測」の関連公式・原理を確認し、1カード1論点でAIが再構成した補足学習問題です。記載の章・ページは関連トピックの参照であり、元の過去問全文や設問の直接出典を主張するものではありません。
+
+## 2026-11-30　第3弾候補から17問を採用
+
+選択された候補：**No.1、4、5、6、7、8、9、10、12、15、16、17、18、23、28、29、30**。
+
+- 新規問題ID：`den1-039` ～ `den1-055`（**17問**）
+- 共通問題総数：**55問**。以前の38問（`den1-001` ～ `den1-038`）はID・内容ともに変更していません。
+- SVG画像：新規**11点**を追加し、既存のΔ結線画像と新規図の共用を含め17問中13問に図を紐付け。画像ファイル総数は35点。
+- 分野別追加：静電界3、磁界・電磁誘導4、回路網定理2、三相交流・共振3、RC過渡現象1、演算増幅器1、電気・電子計測3。
+- 各カードに問題文、正答、KaTeX用のLaTeX数式、解説、成立条件・試験対策ポイント、出典区分、問題図（該当する場合）を登録。
+- `sw.js` は `denken1-theory-static-v7` に更新し、全35点の図・問題データをオフライン対象へ追加。
+
+**出典の扱い**：ユーザー提供の第3弾問題候補を採用し、添付参考書『第1章 電磁気』『第2章 電気回路』『第3章 電子理論』『第4章 電気・電子計測』の関連領域を参照しました。すべて単語帳向けの再構成問題であり、特定年度・問番号の原題をそのまま転載していません。個別の原題との直接対応を確認できていない補足公式は `sourceType` に「一般公式の補足・AI再構成」と明記しました。
+
+学習履歴、メモ、Firebaseの個人用問題変更は `questions.json` とは別保存のため変更していません。既存のカードID、保管・削除履歴、応用情報技術者試験用リポジトリも変更していません。
