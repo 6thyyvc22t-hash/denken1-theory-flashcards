@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="磁性体のB-Hヒステリシスループ"><title>磁性体のB-Hヒステリシスループ</title><desc>問題に必要な構造と記号のみ。答えの式は記載していない。</desc><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#2868a1"/></marker></defs><rect x="1" y="1" width="758" height="378" rx="17" fill="#fff" stroke="#d3e2ed" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" font-size="19" fill="#263e55"><text x="24" y="39" font-size="23" font-weight="bold">磁性体のB-Hヒステリシスループ</text>
+<path d="M128 199H633 M380 304V70" stroke="#263e55" stroke-width="2.6"/>
+<path d="M623 192L634 199L623 206 M373 82L380 70L387 82" fill="none" stroke="#263e55" stroke-width="2.5"/>
+<text x="648" y="206">H</text><text x="390" y="80">B</text>
+<path d="M231 274C146 177 278 128 530 116 C617 210 487 259 231 274Z" stroke="#2868a1" stroke-width="4" fill="#e5f1fa"/>
+<path d="M279 261L251 270 M490 122L518 118" stroke="#b9653b" stroke-width="3.5" marker-end="url(#arrow)"/>
+<text x="478" y="95">1周期</text><text x="263" y="323">ループ内部の面積に注目</text>
+<text x="24" y="350" fill="#607589" font-size="16">単位体積あたりの損失エネルギーとB-H曲線の関係を問う</text></g></svg>
