@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="負荷付き二端子対回路"><title>負荷付き二端子対回路</title><desc>設問の状態を示す図。答えの式や数値は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#30649b"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" fill="#ffffff" stroke="#e0e8ef" stroke-width="2"/><g fill="#243953" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="20"><text x="24" y="40" font-weight="700" font-size="24">負荷付き二端子対回路</text>
+<rect x="228" y="115" width="205" height="155" rx="6" fill="#e9f2fb" stroke="#243953" stroke-width="3"/>
+<text x="330" y="198" text-anchor="middle" font-size="26">F行列</text>
+<path d="M98 148H228 M433 148H539 M539 148V181 M539 238V266H433 M98 236H228" stroke="#243953" stroke-width="3" fill="none"/>
+<rect x="521" y="181" width="36" height="57" rx="3" fill="#fff7ea" stroke="#243953" stroke-width="3"/>
+<text x="569" y="213">ZL</text><text x="93" y="126">入力</text><text x="470" y="124">出力</text>
+<path d="M107 293H191" stroke="#30649b" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="103" y="319" fill="#30649b">入力側</text>
+<text x="26" y="352" font-size="15" fill="#58708b">F行列に結合する終端負荷 ZL</text></g></svg>
