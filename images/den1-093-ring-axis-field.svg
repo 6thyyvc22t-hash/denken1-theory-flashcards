@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="リング電荷と中心軸上の電界"><title>リング電荷と中心軸上の電界</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">リング電荷と中心軸上の電界</text>
+<ellipse cx="270" cy="192" rx="150" ry="55" fill="#dcecf7" stroke="#243e59" stroke-width="4"/>
+<circle cx="270" cy="192" r="5" fill="#243e59"/>
+<path d="M270 192H637" stroke="#9ebace" stroke-width="2.5" stroke-dasharray="8 7"/>
+<circle cx="560" cy="192" r="7" fill="#b65a42"/>
+<path d="M270 193H419" stroke="#286ca7" stroke-width="3.5" marker-end="url(#arr)"/>
+<text x="339" y="181">z</text>
+<path d="M270 192L270 137" stroke="#286ca7" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="283" y="156">a</text>
+<text x="570" y="178">観測点 P</text><text x="133" y="286">全電荷 Q</text><text x="488" y="245">軸方向成分 E_z</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">リング半径 a、均一な線電荷、誘電率 ε</text></g></svg>
