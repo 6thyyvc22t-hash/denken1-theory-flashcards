@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="分布定数線路の微小区間 Δx">
+<title>分布定数線路の微小区間 Δx</title><desc>図は条件・記号のみを示し、解答は含まない</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#1660ac"/></marker>
+<pattern id="hatched" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#b5cfe4" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="718" height="358" rx="18" fill="white" stroke="#d9e5ef" stroke-width="2"/>
+<g fill="#1c3450" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="19">
+<text x="28" y="38" font-size="23" font-weight="700">分布定数線路の微小区間 Δx</text><text x="28" y="338" fill="#526b81" font-size="16">R・L・G・C は単位長さ当たりの線路定数</text>
+
+<path d="M110 120H228 M308 120H368 M480 120H608 M110 267H608" stroke="#1c3450" stroke-width="3.5" fill="none"/>
+<rect x="228" y="107" width="80" height="26" fill="#e7f0fa" stroke="#1c3450" stroke-width="3"/><text x="246" y="96">RΔx</text>
+<path d="M368 120C375 92 388 92 396 120C403 92 416 92 424 120C431 92 444 92 452 120C459 92 472 92 480 120" fill="none" stroke="#1c3450" stroke-width="3"/>
+<text x="407" y="75">LΔx</text>
+<path d="M512 120V174 M512 202V267" stroke="#1c3450" stroke-width="3"/>
+<path d="M485 174H539 M485 202H539" stroke="#1c3450" stroke-width="3"/>
+<text x="532" y="189">CΔx</text>
+<path d="M584 120V167 M584 220V267" stroke="#1c3450" stroke-width="3"/>
+<rect x="570" y="167" width="28" height="53" fill="#e7f0fa" stroke="#1c3450" stroke-width="3"/>
+<text x="608" y="196">GΔx</text>
+<path d="M120 47H215" stroke="#1660ac" stroke-width="2.5" marker-end="url(#arrow)"/><text x="137" y="34">伝搬方向 x</text>
+</g></svg>
