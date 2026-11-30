@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="遅れ力率負荷への進相コンデンサ接続"><title>遅れ力率負荷への進相コンデンサ接続</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">遅れ力率負荷への進相コンデンサ接続</text>
+<path d="M113 120H598 M113 294H598 M113 120V181 M113 233V294 M421 120V172 M421 208V294" stroke="#243e59" stroke-width="3.5" fill="none"/>
+<circle cx="113" cy="207" r="28" fill="white" stroke="#243e59" stroke-width="3"/><text x="104" y="215">~</text>
+<rect x="580" y="161" width="36" height="89" rx="3" fill="#dcecf7" stroke="#243e59" stroke-width="3"/>
+<path d="M598 120V161 M598 250V294" stroke="#243e59" stroke-width="3"/>
+<path d="M396 172H446 M396 208H446" stroke="#243e59" stroke-width="4"/>
+<text x="447" y="191">C</text><text x="624" y="203">負荷</text>
+<text x="230" y="89">改善前 φ₁ → 改善後 φ₂</text>
+<text x="261" y="333">進相コンデンサの無効電力 Qc</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">有効電力Pが一定の誘導性負荷</text></g></svg>
