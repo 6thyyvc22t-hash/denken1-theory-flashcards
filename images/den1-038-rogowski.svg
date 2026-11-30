@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="ロゴウスキーコイルによる電流測定"><title>ロゴウスキーコイルによる電流測定</title><desc>設問の状態を示す図。答えの式や数値は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#30649b"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" fill="#ffffff" stroke="#e0e8ef" stroke-width="2"/><g fill="#243953" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="20"><text x="24" y="40" font-weight="700" font-size="24">ロゴウスキーコイルによる電流測定</text>
+<path d="M368 90V288" stroke="#243953" stroke-width="11" stroke-linecap="round"/>
+<path d="M368 275V154" stroke="#30649b" stroke-width="4" marker-end="url(#arr)"/>
+<text x="389" y="170" fill="#30649b">測定電流 i(t)</text>
+<ellipse cx="367" cy="208" rx="168" ry="77" fill="none" stroke="#243953" stroke-width="4"/>
+<ellipse cx="367" cy="208" rx="125" ry="47" fill="none" stroke="#b7c8da" stroke-width="3"/>
+<path d="M536 208L493 208" stroke="#30649b" stroke-width="3"/><path d="M530 228L489 220" stroke="#30649b" stroke-width="3"/><path d="M513 247L476 232" stroke="#30649b" stroke-width="3"/><path d="M487 263L456 242" stroke="#30649b" stroke-width="3"/><path d="M452 276L430 250" stroke="#30649b" stroke-width="3"/><path d="M411 283L400 254" stroke="#30649b" stroke-width="3"/><path d="M367 286L367 256" stroke="#30649b" stroke-width="3"/><path d="M323 283L334 254" stroke="#30649b" stroke-width="3"/><path d="M283 276L304 250" stroke="#30649b" stroke-width="3"/><path d="M247 263L278 242" stroke="#30649b" stroke-width="3"/><path d="M221 247L258 232" stroke="#30649b" stroke-width="3"/><path d="M204 228L245 220" stroke="#30649b" stroke-width="3"/><path d="M198 208L241 208" stroke="#30649b" stroke-width="3"/>
+<path d="M535 208H631V262" stroke="#bb5a42" stroke-width="3" fill="none"/>
+<text x="563" y="282">誘導起電力 e(t)</text>
+<text x="105" y="111">環状の検出コイル</text>
+<text x="26" y="352" font-size="15" fill="#58708b">巻線の向き・極性の定義に注意</text></g></svg>
