@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="矩形パルス電圧を受ける直列RL回路"><title>矩形パルス電圧を受ける直列RL回路</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">矩形パルス電圧を受ける直列RL回路</text>
+<path d="M90 140H215 M301 140H361 M523 140H628V284H90V140" stroke="#243e59" stroke-width="3.5" fill="none"/>
+<rect x="215" y="126" width="86" height="28" fill="#dcecf7" stroke="#243e59" stroke-width="3"/>
+<text x="240" y="113">R</text>
+<path d="M361 140C373 105 386 105 398 140 C410 105 423 105 435 140 C447 105 460 105 472 140 C484 105 497 105 509 140 H523" stroke="#243e59" stroke-width="3.2" fill="none"/>
+<text x="442" y="98">L</text>
+<path d="M90 140V168 M90 228V284" stroke="#243e59" stroke-width="3.5"/>
+<circle cx="90" cy="198" r="30" fill="white" stroke="#243e59" stroke-width="3"/><text x="81" y="205">e</text>
+<path d="M307 89H380" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/><text x="318" y="79">i(t)</text>
+<text x="151" y="329">e(t): 0〜aで E₀、以後0</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">電源なしの初期電流0、R・L一定</text></g></svg>
