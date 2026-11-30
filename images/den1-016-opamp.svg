@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="理想演算増幅器・負帰還回路">
+<title>理想演算増幅器・負帰還回路</title><desc>図は条件・記号のみを示し、解答は含まない</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#1660ac"/></marker>
+<pattern id="hatched" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#b5cfe4" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="718" height="358" rx="18" fill="white" stroke="#d9e5ef" stroke-width="2"/>
+<g fill="#1c3450" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="19">
+<text x="28" y="38" font-size="23" font-weight="700">理想演算増幅器・負帰還回路</text><text x="28" y="338" fill="#526b81" font-size="16">負帰還が成立し、出力は飽和していない</text>
+
+<path d="M300 104L300 265L520 183Z" stroke="#1c3450" stroke-width="3" fill="#e9f4ff"/>
+<path d="M180 148H300M180 221H300 M520 183H630" stroke="#1c3450" stroke-width="3" fill="none"/>
+<text x="314" y="151">−</text><text x="313" y="235">+</text>
+<text x="107" y="141">V−</text><text x="106" y="242">V+</text><text x="634" y="186">Vo</text>
+<path d="M574 183V70H246V148H180" stroke="#1660ac" stroke-width="3" fill="none"/>
+<text x="406" y="58" fill="#1660ac">負帰還経路</text>
+<text x="390" y="184" font-size="16">理想OP</text>
+</g></svg>
