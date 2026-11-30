@@ -4,5 +4,5 @@
 <text x="648" y="206">H</text><text x="390" y="80">B</text>
 <path d="M231 274C146 177 278 128 530 116 C617 210 487 259 231 274Z" stroke="#2868a1" stroke-width="4" fill="#e5f1fa"/>
 <path d="M279 261L251 270 M490 122L518 118" stroke="#b9653b" stroke-width="3.5" marker-end="url(#arrow)"/>
-<text x="478" y="95">1周期</text><text x="263" y="323">ループ内部の面積に注目</text>
-<text x="24" y="350" fill="#607589" font-size="16">単位体積あたりの損失エネルギーとB-H曲線の関係を問う</text></g></svg>
+<text x="478" y="95">1周期</text><text x="263" y="323">磁化を1周期変化させたときの応答</text>
+<text x="24" y="350" fill="#607589" font-size="16">磁束密度Bと磁界Hの往路・復路</text></g></svg>
