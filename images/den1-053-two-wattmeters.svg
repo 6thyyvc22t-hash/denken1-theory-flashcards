@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-label="三相3線式回路の二電力計法"><title>三相3線式回路の二電力計法</title><desc>問題の条件と記号のみ。解答の式は含まない。</desc><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#3166a1"/></marker></defs><rect x="1" y="1" width="798" height="388" rx="20" fill="white" stroke="#d8e3ed" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243750" font-size="21"><text x="24" y="40" font-size="24" font-weight="bold">三相3線式回路の二電力計法</text>
+<path d="M85 124H315 M375 124H673 M85 193H673 M85 262H315 M375 262H673" stroke="#243750" stroke-width="3.5" fill="none"/>
+<rect x="315" y="107" width="60" height="34" fill="#eaf3fa" stroke="#243750" stroke-width="3"/>
+<rect x="315" y="245" width="60" height="34" fill="#eaf3fa" stroke="#243750" stroke-width="3"/>
+<text x="334" y="100">W1</text><text x="334" y="239">W2</text><text x="63" y="131">a</text><text x="63" y="200">b</text><text x="63" y="269">c</text>
+<path d="M346 145V194 M346 244V193" stroke="#3166a1" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+<text x="389" y="166" fill="#3166a1">W1の電圧回路</text>
+<text x="389" y="230" fill="#3166a1">W2の電圧回路</text>
+<rect x="673" y="106" width="64" height="172" rx="6" fill="#f4f6f9" stroke="#243750" stroke-width="3"/>
+<text x="682" y="199">負荷</text>
+<text x="25" y="365" font-size="16" fill="#556b80">a・c線に電流コイル、電圧コイルはb線基準</text></g></svg>
