@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="単相交流の電力三角形"><title>単相交流の電力三角形</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">単相交流の電力三角形</text>
+<path d="M194 276H542V91Z" fill="#e8f3fb" stroke="#243e59" stroke-width="3.5"/>
+<path d="M524 276V256H542" fill="none" stroke="#243e59" stroke-width="2"/>
+<text x="341" y="302" text-anchor="middle">有効電力 P</text>
+<text x="560" y="188">無効電力 Q</text>
+<text x="277" y="156">皮相電力 |S|</text>
+<path d="M247 276A52 52 0 0 0 240 244" stroke="#286ca7" stroke-width="2.5" fill="none"/>
+<text x="263" y="255">φ</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">正弦波定常状態・電力の大きさと方向を表す</text></g></svg>
