@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="一様に帯電した絶縁体球の内部電界"><title>一様に帯電した絶縁体球の内部電界</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">一様に帯電した絶縁体球の内部電界</text>
+<circle cx="330" cy="195" r="119" fill="#dcecf7" stroke="#243e59" stroke-width="3.5"/>
+<text x="255" y="163" fill="#b65a42" font-size="21">+</text><text x="279" y="244" fill="#b65a42" font-size="21">+</text><text x="365" y="129" fill="#b65a42" font-size="21">+</text><text x="408" y="227" fill="#b65a42" font-size="21">+</text><text x="335" y="270" fill="#b65a42" font-size="21">+</text>
+<circle cx="330" cy="195" r="5" fill="#243e59"/><path d="M330 195H448" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/>
+<text x="380" y="186">a</text><circle cx="397" cy="195" r="5" fill="#b65a42"/><text x="397" y="225">P</text>
+<path d="M330 235H397" stroke="#286ca7" stroke-width="2.5"/><text x="357" y="257">r</text>
+<text x="507" y="133">体積電荷密度 ρ</text><text x="507" y="168">誘電率 ε</text><text x="507" y="203">観測点 P（r ＜ a）</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">電荷密度は一様で、球対称の静電界</text></g></svg>
