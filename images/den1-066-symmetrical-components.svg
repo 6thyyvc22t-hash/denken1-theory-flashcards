@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" role="img" aria-labelledby="title desc">
+<title id="title">三相フェーザと対称座標成分</title><desc id="desc">問題の条件と記号のみを示す模式図。答えの式は含まない。</desc><defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#23649d"/></marker></defs>
+<rect x="1" y="1" width="798" height="388" rx="18" fill="white" stroke="#d9e7f2" stroke-width="2"/>
+<g fill="#203851" font-family="Arial,'Noto Sans JP',sans-serif" font-size="19"><text x="25" y="41" font-size="24" font-weight="700">三相フェーザと対称座標成分</text>
+<circle cx="365" cy="204" r="5" fill="#203851"/>
+<path d="M365 204L582 204 M365 204L247 342 M365 204L247 65" stroke="#23649d" stroke-width="4" marker-end="url(#ar)"/>
+<text x="595" y="209">Vₐ</text><text x="211" y="346">Vᵦ</text><text x="206" y="65">V𝒸</text>
+<circle cx="365" cy="204" r="135" fill="none" stroke="#abc7df" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="484" y="88">複素平面</text>
+<text x="24" y="362" fill="#516e84" font-size="15">a = exp(j2π/3)、指定された相順で計算</text></g></svg>
