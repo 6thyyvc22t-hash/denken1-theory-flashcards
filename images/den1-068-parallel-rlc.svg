@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" role="img" aria-labelledby="title desc">
+<title id="title">R・L・Cの並列共振回路</title><desc id="desc">問題の条件と記号のみを示す模式図。答えの式は含まない。</desc><defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#23649d"/></marker></defs>
+<rect x="1" y="1" width="798" height="388" rx="18" fill="white" stroke="#d9e7f2" stroke-width="2"/>
+<g fill="#203851" font-family="Arial,'Noto Sans JP',sans-serif" font-size="19"><text x="25" y="41" font-size="24" font-weight="700">R・L・Cの並列共振回路</text>
+<path d="M110 111H680 M110 291H680 M110 111V154 M110 225V291" stroke="#203851" stroke-width="3.5" fill="none"/>
+<circle cx="110" cy="191" r="36" fill="white" stroke="#203851" stroke-width="3"/>
+<text x="99" y="198">~</text>
+<path d="M296 111V173 M296 229V291" stroke="#203851" stroke-width="3"/>
+<rect x="280" y="173" width="32" height="56" fill="#e7f2fd" stroke="#203851" stroke-width="3"/>
+<text x="331" y="203">R</text>
+<path d="M475 111V146 M475 146C448 157 448 168 475 180 C502 192 502 204 475 216 C448 228 448 239 475 247 M475 247V291" stroke="#203851" stroke-width="3" fill="none"/>
+<text x="510" y="207">L</text>
+<path d="M629 111V181 M629 215V291 M604 181H654 M604 215H654" stroke="#203851" stroke-width="3" fill="none"/>
+<text x="666" y="204">C</text>
+<text x="24" y="362" fill="#516e84" font-size="15">理想素子で、RはL・Cと並列</text></g></svg>
