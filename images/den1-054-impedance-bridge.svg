@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-label="交流ブリッジの4辺と検出器"><title>交流ブリッジの4辺と検出器</title><desc>問題の条件と記号のみ。解答の式は含まない。</desc><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#3166a1"/></marker></defs><rect x="1" y="1" width="798" height="388" rx="20" fill="white" stroke="#d8e3ed" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243750" font-size="21"><text x="24" y="40" font-size="24" font-weight="bold">交流ブリッジの4辺と検出器</text>
+<path d="M385 91L211 194L385 298L560 194Z" stroke="#243750" stroke-width="3.5" fill="none"/>
+<rect x="262" y="117" width="61" height="31" transform="rotate(-31 293 132)" fill="#eaf3fa" stroke="#243750" stroke-width="2.5"/>
+<rect x="449" y="117" width="61" height="31" transform="rotate(31 480 132)" fill="#eaf3fa" stroke="#243750" stroke-width="2.5"/>
+<rect x="263" y="241" width="61" height="31" transform="rotate(31 294 256)" fill="#eaf3fa" stroke="#243750" stroke-width="2.5"/>
+<rect x="448" y="241" width="61" height="31" transform="rotate(-31 479 256)" fill="#eaf3fa" stroke="#243750" stroke-width="2.5"/>
+<text x="243" y="121">Z1</text><text x="506" y="121">Z3</text>
+<text x="248" y="288">Z2</text><text x="516" y="288">Z4</text>
+<path d="M211 194H343 M427 194H560" stroke="#3166a1" stroke-width="3" fill="none"/>
+<circle cx="385" cy="194" r="43" fill="white" stroke="#3166a1" stroke-width="3"/><text x="369" y="203">G</text>
+<path d="M385 91V60 M385 298V327" stroke="#243750" stroke-width="3"/>
+<text x="399" y="74">~電源</text><text x="403" y="319">電源端子</text>
+<text x="25" y="365" font-size="16" fill="#556b80">検出器電流ゼロの平衡条件を求める</text></g></svg>
