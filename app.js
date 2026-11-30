@@ -111,7 +111,9 @@ function validateDeck(raw){
     seen.add(c.id);
     if(!categories.has(c.category)||typeof c.question!=='string'||!c.question.trim()||typeof c.answer!=='string'||!c.answer.trim())throw Error('問題文・正答・分野が不正です');
     for(const f of ['explanation','point'])if(c[f]!=null&&typeof c[f]!=='string')throw Error('解説・ポイントが不正です');
-     for(const f of ['origin','image','imageAlt','answerLatex','type','sourceType'])if(c[f]!=null&&typeof c[f]!=='string')throw Error('補足情報の形式が不正です: '+f);
+     for(const f of ['origin','image','imageAlt','answerLatex','type','sourceType','methodFormula','methodFormulaLatex','conditions'])if(c[f]!=null&&typeof c[f]!=='string')throw Error('補足情報の形式が不正です: '+f);
+     if(c.methodSteps!=null&&(!Array.isArray(c.methodSteps)||c.methodSteps.length!==3||c.methodSteps.some(x=>typeof x!=='string'||!x.trim()||x.length>400)))throw Error('解法の3ステップは3件の文字列で登録してください');
+     if((c.methodFormulaLatex||'').length>2000)throw Error('解法数式は2000文字までです');
      if(c.image&&(!/^images\/[A-Za-z0-9._-]+\.(?:svg|png|jpg|jpeg|webp)$/i.test(c.image)||c.image.includes('..')))throw Error('画像はimages/内の画像のみ指定してください');
      if((c.answerLatex||'').length>2000)throw Error('数式は2000文字までです');
     return {...c};
@@ -312,10 +314,24 @@ function render(){
    const safePic=typeof card.image==='string'&&/^images\/[A-Za-z0-9._-]+\.(?:svg|png|jpg|jpeg|webp)$/i.test(card.image)&&!card.image.includes('..');
    fig.classList.toggle('hidden',state.answerShown||!safePic);
    if(safePic){if(img.getAttribute('src')!==card.image)img.src=card.image;img.alt=card.imageAlt||'問題の回路図';}
+   const method=Array.isArray(card.methodSteps)&&card.methodSteps.length===3;
+   $('answerLabel').textContent=method?'解法方針':'正答';
    const ans=$('answerText');ans.textContent=card.answer;
-   if(card.answerLatex&&window.katex?.render){try{window.katex.render(card.answerLatex,ans,{displayMode:true,throwOnError:false,trust:false});}catch{ans.textContent=card.answer;}}
-   $('sourceText').textContent=card.origin?'出典：'+card.origin:'';
-   $('explanationText').textContent=card.explanation||'';
+   if(!method&&card.answerLatex&&window.katex?.render){try{window.katex.render(card.answerLatex,ans,{displayMode:true,throwOnError:false,trust:false});}catch{ans.textContent=card.answer;}}
+   $('methodArea').classList.toggle('hidden',!method);
+   $('methodExplanationLabel').classList.toggle('hidden',!method);
+   if(method){
+     for(let i=0;i<3;i++)$('methodStep'+(i+1)).textContent=card.methodSteps[i];
+     const formula=$('methodFormula');
+     formula.textContent=card.methodFormula||'';
+     if(card.methodFormulaLatex&&window.katex?.render){
+       try{window.katex.render(card.methodFormulaLatex,formula,{displayMode:true,throwOnError:false,trust:false})}
+       catch{formula.textContent=card.methodFormula||''}
+     }
+     $('methodConditions').textContent='成立条件：'+(card.conditions||'');
+   }
+   $('sourceText').textContent=[card.sourceType?'出典区分：'+card.sourceType:'',card.origin?'出典：'+card.origin:''].filter(Boolean).join(' ／ ');
+   $('explanationText').textContent=(method?'解説：':'')+(card.explanation||'');
    $('pointText').textContent=card.point?'試験対策：'+card.point:'';
    $('answerArea').classList.toggle('hidden',!state.answerShown);
    $('cardSide').textContent=state.answerShown?'裏面・正答':'表面・問題';
