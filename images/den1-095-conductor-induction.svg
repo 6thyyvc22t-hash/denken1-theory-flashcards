@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="帯電した導体球と孤立中空導体球殻"><title>帯電した導体球と孤立中空導体球殻</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">帯電した導体球と孤立中空導体球殻</text>
+<circle cx="327" cy="203" r="128" fill="#dcecf7" stroke="#243e59" stroke-width="4"/>
+<circle cx="327" cy="203" r="89" fill="white" stroke="#243e59" stroke-width="3"/>
+<circle cx="327" cy="203" r="47" fill="#c3d9eb" stroke="#243e59" stroke-width="3"/>
+<text x="327" y="211" text-anchor="middle" font-size="22">+Q</text>
+<path d="M441 122H556" stroke="#286ca7" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="567" y="118">導体球殻</text><text x="565" y="147">全電荷 0</text>
+<path d="M386 267H534" stroke="#286ca7" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="545" y="268">空洞</text>
+<text x="50" y="319">静電平衡・球殻は大地から絶縁</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">内面と外面の誘導電荷の合計を問う</text></g></svg>
