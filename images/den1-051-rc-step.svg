@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-label="直列 RC 回路：スイッチ投入後の電圧"><title>直列 RC 回路：スイッチ投入後の電圧</title><desc>問題の条件と記号のみ。解答の式は含まない。</desc><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#3166a1"/></marker></defs><rect x="1" y="1" width="798" height="388" rx="20" fill="white" stroke="#d8e3ed" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243750" font-size="21"><text x="24" y="40" font-size="24" font-weight="bold">直列 RC 回路：スイッチ投入後の電圧</text>
+<path d="M122 120H216 M250 120H303 M378 120H490 M490 120V174 M490 205V278H122V236" stroke="#243750" stroke-width="3.5" fill="none"/>
+<circle cx="122" cy="199" r="36" fill="white" stroke="#243750" stroke-width="3"/><path d="M122 120V163 M122 235V278" stroke="#243750" stroke-width="3.5"/>
+<text x="111" y="189">+</text><text x="114" y="220">−</text><text x="61" y="206">E</text>
+<circle cx="216" cy="120" r="5" fill="#243750"/><circle cx="250" cy="120" r="5" fill="#243750"/>
+<path d="M216 120L244 98" stroke="#243750" stroke-width="3"/><text x="206" y="80">t=0</text>
+<rect x="303" y="106" width="75" height="28" rx="3" fill="#eaf3fa" stroke="#243750" stroke-width="3"/><text x="332" y="94">R</text>
+<path d="M460 174H520 M460 205H520" stroke="#243750" stroke-width="4"/>
+<text x="539" y="190">C</text><path d="M555 174V205" stroke="#3166a1" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="569" y="197">vC(t)</text>
+<text x="25" y="365" font-size="16" fill="#556b80">初期電圧 0、E は直流定電圧</text></g></svg>
