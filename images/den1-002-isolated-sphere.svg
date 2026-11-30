@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="孤立導体球と周囲の誘電体">
+<title>孤立導体球と周囲の誘電体</title><desc>図は条件・記号のみを示し、解答は含まない</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#1660ac"/></marker>
+<pattern id="hatched" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#b5cfe4" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="718" height="358" rx="18" fill="white" stroke="#d9e5ef" stroke-width="2"/>
+<g fill="#1c3450" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="19">
+<text x="28" y="38" font-size="23" font-weight="700">孤立導体球と周囲の誘電体</text><text x="28" y="338" fill="#526b81" font-size="16">球の半径 a、周囲は均一な媒質</text>
+
+<circle cx="329" cy="181" r="90" stroke="#1c3450" stroke-width="3" fill="#d8e7f5"/>
+<circle cx="329" cy="181" r="4" fill="#1c3450"/>
+<path d="M329 181L419 181" stroke="#1660ac" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="370" y="168" fill="#1660ac">a</text><text x="330" y="290" text-anchor="middle">導体球</text>
+<text x="532" y="128">媒質の誘電率 ε</text><text x="530" y="160" font-size="16">無限遠で電位 0</text>
+</g></svg>
