@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="対称三相Y結線の相電圧と線間電圧"><title>対称三相Y結線の相電圧と線間電圧</title><desc>設問の状態を示す図。答えの式や数値は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#30649b"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" fill="#ffffff" stroke="#e0e8ef" stroke-width="2"/><g fill="#243953" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="20"><text x="24" y="40" font-weight="700" font-size="24">対称三相Y結線の相電圧と線間電圧</text>
+<circle cx="354" cy="220" r="7" fill="#243953"/>
+<path d="M354 220L354 88 M354 220L214 296 M354 220L494 296" stroke="#243953" stroke-width="4" fill="none"/>
+<circle cx="354" cy="88" r="8" fill="#ffffff" stroke="#243953" stroke-width="3"/>
+<circle cx="214" cy="296" r="8" fill="#ffffff" stroke="#243953" stroke-width="3"/>
+<circle cx="494" cy="296" r="8" fill="#ffffff" stroke="#243953" stroke-width="3"/>
+<text x="364" y="75">a</text><text x="184" y="317">b</text><text x="507" y="315">c</text><text x="371" y="236">n</text>
+<path d="M554 110L554 272" stroke="#30649b" stroke-width="3" marker-end="url(#arr)"/>
+<text x="574" y="178" fill="#30649b">相電圧 Va,Vb,Vc</text>
+<text x="26" y="352" font-size="15" fill="#58708b">各相の電圧は平衡し120°ずつ位相がずれる</text></g></svg>
