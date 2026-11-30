@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-label="一様なリング状電荷と軸上の観測点"><title>一様なリング状電荷と軸上の観測点</title><desc>問題の条件と記号のみ。解答の式は含まない。</desc><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#3166a1"/></marker></defs><rect x="1" y="1" width="798" height="388" rx="20" fill="white" stroke="#d8e3ed" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243750" font-size="21"><text x="24" y="40" font-size="24" font-weight="bold">一様なリング状電荷と軸上の観測点</text>
+<ellipse cx="277" cy="204" rx="143" ry="48" fill="#eaf3fa" stroke="#243750" stroke-width="4"/>
+<circle cx="277" cy="204" r="6"/><path d="M277 204H429" stroke="#3166a1" stroke-width="3" marker-end="url(#a)"/>
+<path d="M277 204L277 152" stroke="#3166a1" stroke-width="3" marker-end="url(#a)"/>
+<path d="M277 204H622" stroke="#98b4cd" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="558" cy="204" r="8" fill="#b75d43"/><text x="569" y="187">観測点 P</text>
+<text x="293" y="191" fill="#3166a1">a</text><text x="408" y="227">軸方向 z</text>
+<text x="152" y="284">リング上の全電荷 Q</text><text x="557" y="238">電位 V</text>
+<text x="25" y="365" font-size="16" fill="#556b80">均一誘電率 ε、無限遠で電位0</text></g></svg>
