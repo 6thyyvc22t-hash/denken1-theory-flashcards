@@ -40,3 +40,12 @@
 .cardScoreCorrect{color:var(--green);white-space:nowrap}
 .cardScoreWrong{color:var(--red);white-space:nowrap}
 @media(max-width:600px){.cardScores{gap:3px 9px;font-size:11px}.cardScores strong{font-size:13px}}
+
+/* 解法手順型: 表面は問題と図のみ。裏面に解法の3段階を表示。 */
+.methodArea{margin:14px 0 17px;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:#172c45}
+.methodSteps{list-style:none;margin:6px 0 16px;padding:0;display:flex;flex-direction:column;gap:10px}
+.methodSteps li{display:flex;gap:11px;align-items:flex-start;font-size:14px;line-height:1.7}
+.methodStepTag{flex:none;font-size:11px;color:#b6d6ff;font-weight:800;padding:4px 7px;border-radius:7px;background:#254466;white-space:nowrap}
+.methodFormula{overflow-wrap:anywhere;font-size:17px;line-height:1.6;overflow-x:auto}
+.methodConditions{font-size:13px;line-height:1.75;color:#c5d7ef;border-top:1px solid #324764;margin:13px 0 0;padding-top:10px}
+@media(max-width:600px){.methodArea{padding:11px}.methodSteps li{font-size:13px}.methodFormula{font-size:15px}}
