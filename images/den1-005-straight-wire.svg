@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="無限長直線導体の周囲の磁界">
+<title>無限長直線導体の周囲の磁界</title><desc>図は条件・記号のみを示し、解答は含まない</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#1660ac"/></marker>
+<pattern id="hatched" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#b5cfe4" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="718" height="358" rx="18" fill="white" stroke="#d9e5ef" stroke-width="2"/>
+<g fill="#1c3450" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="19">
+<text x="28" y="38" font-size="23" font-weight="700">無限長直線導体の周囲の磁界</text><text x="28" y="338" fill="#526b81" font-size="16">導体の中心から観測点までの距離 r</text>
+
+<path d="M260 85V280" stroke="#1c3450" stroke-width="12" stroke-linecap="round"/>
+<path d="M260 242V122" stroke="#1660ac" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="283" y="158">電流 I</text>
+<circle cx="260" cy="185" r="112" stroke="#a9c8df" stroke-width="2" fill="none" stroke-dasharray="6 8"/>
+<path d="M260 185H529" stroke="#1660ac" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="393" y="170" fill="#1660ac">r</text>
+<circle cx="535" cy="185" r="7" fill="#cb553b"/><text x="548" y="214">観測点 P</text>
+<text x="80" y="308" font-size="16">真空中（μ₀）</text>
+</g></svg>
