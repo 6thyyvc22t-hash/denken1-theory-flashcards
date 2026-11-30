@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-labelledby="title desc"><title id="title">空隙をもつ鉄心と励磁コイル</title><desc id="desc">問題の条件だけを表した模式図。解答式や解法の手順は表示していない。</desc><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L8 4.5L0 9Z" fill="#2266a5"/></marker></defs><rect x="1" y="1" width="798" height="398" rx="17" fill="white" stroke="#d8e6f1" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#233c54" font-size="19"><text x="22" y="42" font-weight="700" font-size="23">空隙をもつ鉄心と励磁コイル</text>
+<path d="M220 93H589V322H220V93 M297 159H514V257H297V159" fill="#e4f1fb" fill-rule="evenodd" stroke="#233c54" stroke-width="4"/>
+<rect x="448" y="253" width="69" height="12" fill="white"/>
+<path d="M448 252V266 M517 252V266" stroke="#233c54" stroke-width="3"/>
+<path d="M481 256V296" stroke="#2266a5" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="495" y="309">空隙 g</text>
+<path d="M196 126L241 144" stroke="#cc7346" stroke-width="4"/><path d="M196 158L241 176" stroke="#cc7346" stroke-width="4"/><path d="M196 190L241 208" stroke="#cc7346" stroke-width="4"/><path d="M196 222L241 240" stroke="#cc7346" stroke-width="4"/>
+<text x="81" y="158">巻数 N</text><text x="81" y="191">電流 I</text><text x="347" y="116">鉄心</text>
+<path d="M353 207H422" stroke="#2266a5" stroke-width="3" marker-end="url(#arrow)"/><text x="349" y="194">磁束 Φ</text>
+<text x="20" y="370" fill="#61768a" font-size="15">鉄心透磁率 μ・磁路長 ℓ・断面積 S、空隙長 g</text></g></svg>
