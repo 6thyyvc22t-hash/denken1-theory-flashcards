@@ -4,7 +4,7 @@
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現在21問（`den1-001`〜`den1-021`））
+- **共通問題の正本**: `questions.json` （現在38問（`den1-001`〜`den1-038`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-全21問：`questions.json`、回路図・模式図：`images/` 内の13点のSVG（うち新規12点）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全38問：`questions.json`、回路図・模式図：`images/` 内の24点のSVG（第2弾で11点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -96,3 +96,17 @@ iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が
 正答・LaTeX・解説・成立条件・試験ポイント・出典情報をカードごとに格納。出典は添付参考書の該当テーマに関する関連論点で、**いずれも原題そのままの転載ではなくAIによる公式・解法の再構成**です。公式補足を含み、文献のページは厳密な一対一の原題出典を意味しません。
 
 `questions.json` 以外の成績・メモ・Firebase個人用差分データ、応用情報用リポジトリは変更していません。公開問題のIDを置き換えないため、既存の採点・メモの参照先も維持しています。
+
+## 2026-11-30　第2弾候補から17問を採用
+
+選択番号：**1、2、3、4、5、6、7、8、9、10、13、14、15、16、17、18、30**。
+
+- 追加問題ID：`den1-022`〜`den1-038`
+- 追加後の共通問題総数：**38問**
+- 新規SVG図：**11枚**。旧図の再利用を含め、第2弾の13問に図を紐付け
+- 分野別追加：静電界5、磁界4、直流・二端子対回路3、三相交流・共振4、電気・電子計測1
+- 一つ一つの問題に解答・LaTeX・解説・成立条件・試験対策ポイント・出典／再構成の区別を記録
+- `sw.js` を **static-v6** に更新。公開問題と全24点のSVGをオフライン用キャッシュに含めた
+- 既存の `den1-001`〜`den1-021`、退役ID、保管中問題、個人の学習記録・メモ、Firebaseの個人用データは変更していない
+
+**出典について**：第1章「電磁気」、第2章「電気回路」、第4章「電気・電子計測」の関連公式・原理を確認し、1カード1論点でAIが再構成した補足学習問題です。記載の章・ページは関連トピックの参照であり、元の過去問全文や設問の直接出典を主張するものではありません。
