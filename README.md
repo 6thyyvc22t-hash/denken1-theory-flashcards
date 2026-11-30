@@ -4,7 +4,7 @@
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現在91問（`den1-001`〜`den1-091`））
+- **共通問題の正本**: `questions.json` （現在111問（`den1-001`〜`den1-111`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-全91問：`questions.json`、回路図・模式図：`images/` 内の61点のSVG（第5弾で11点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全111問：`questions.json`、回路図・模式図：`images/` 内の76点のSVG（第6弾で15点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -153,3 +153,18 @@ iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が
 - **出典の扱い**：添付参考書の関連テーマを確認し、一般的な公式と第5弾候補に基づき単語帳用に再構成。年度・原題の問番号と一対一に対応した問題ではありません。すべての新規カードの `sourceType` は「一般公式をもとにAIが再構成した補足問題（参考書原題の直接出典は未確認）」です。
 
 Firebase個人学習記録・メモや個人用問題差分は別ストレージのためGitHubのこの変更では更新しません。応用情報用のアプリも変更していません。
+
+## 2026-11-30　第6弾の採用20問
+
+採用候補 No. **1、2、3、4、5、6、8、9、10、11、14、15、16、17、20、21、25、26、28、29** を登録。
+
+- 追加ID：`den1-092`〜`den1-111`（20問）、共通カード総数：**111問**。
+- 以前の91問（`den1-001`〜`den1-091`）のID・問題文・回答・解説・画像・出典は一切書き換えていない。保管済みカードと退役IDも変更なし。
+- 問題ごとに正答、KaTeX用 `answerLatex`、解説、公式の成立条件・試験対策ポイント、出典 `origin`、出典区分 `sourceType` を追加。
+- 新規SVG図15枚、既存SVG図3枚を再利用して新規20問のうち18問に図を設定。合計SVGは**76枚**。
+- Service Worker `denken1-theory-static-v10` で全111問とSVG76枚をオフラインキャッシュ対象に登録。
+- **資料関連の再構成4問**：第1章「電磁気」p24–25の静電誘導（No.4）、第2章「電気回路」p174–175のRL矩形パルス（No.20・21）、第4章「電気・電子計測」p366–367の誘電正接（No.28）。いずれも原題を転載せず、対応する原理・解法を単語帳用に再構成。
+- **一般公式補足16問**：資料の特定年度・問番号と直接対応することは確認されていない。カード単位の `sourceType` で区別。
+- 正誤履歴、メモ、個人の保管・問題変更などはFirebase / 端末の別領域に保持されるため、共通カードの追加時に変更していない。応用情報用リポジトリも変更なし。
+
+なお、動作テストは模擬DOMを用いたコード上の検証であり、iOSの実機表示・同期の確認は別途必要。
