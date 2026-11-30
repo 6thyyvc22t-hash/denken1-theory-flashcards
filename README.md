@@ -1,10 +1,10 @@
 # 電験一種 理論｜図付きデジタル単語帳
 
-更新日：2026-11-25
+更新日：2026-11-30
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現在74問（`den1-001`〜`den1-074`））
+- **共通問題の正本**: `questions.json` （現在91問（`den1-001`〜`den1-091`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-全74問：`questions.json`、回路図・模式図：`images/` 内の50点のSVG（第4弾で15点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全91問：`questions.json`、回路図・模式図：`images/` 内の61点のSVG（第5弾で11点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -139,3 +139,17 @@ iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が
 **出典の注意**：第4弾候補に基づき、画像スキャンの添付参考書『第1章 電磁気』『第2章 電気回路』『第3章 電子理論』『第4章 電気・電子計測』の関連分野として整理した単語帳用の再構成問題です。特定年度の過去問原題と一対一に対応したものとしては登録していません。問題出典の欄には「直接対応未確認」と明記しています。
 
 **既存データ保護**：問題IDを再利用せず、既存問題や保管・退役リストを変更せず、Firebaseの正誤履歴・メモ・個人用問題変更・認証設定、応用情報単語帳には一切書き込んでいません。
+
+## 2026-11-30｜第5弾17問の追加
+
+第5弾採用候補：**No.3、4、5、6、7、8、9、10、11、13、14、15、16、19、20、28、30**。
+
+- 追加：17問（`den1-075`〜`den1-091`）。共通問題は**91問**。
+- 以前の74問（`den1-001`〜`den1-074`）はID・問題文・解答・解説・画像参照先も含め変更なし。
+- 画像：新規SVG11点、既存図5点を再利用。新規17問のうち16問に図を設定。共通画像は合計61点。
+- 出題モード、正誤累積回数、メモ、個人用問題差分、Firebase認証・同期コードを変更なし。
+- `sw.js` は **denken1-theory-static-v9**。問題とSVG61点をオフライン用キャッシュに登録。
+- 正答・KaTeX用数式・解説・成立条件・試験対策ポイント・出典区分を各問題へ保存。
+- **出典の扱い**：添付参考書の関連テーマを確認し、一般的な公式と第5弾候補に基づき単語帳用に再構成。年度・原題の問番号と一対一に対応した問題ではありません。すべての新規カードの `sourceType` は「一般公式をもとにAIが再構成した補足問題（参考書原題の直接出典は未確認）」です。
+
+Firebase個人学習記録・メモや個人用問題差分は別ストレージのためGitHubのこの変更では更新しません。応用情報用のアプリも変更していません。
