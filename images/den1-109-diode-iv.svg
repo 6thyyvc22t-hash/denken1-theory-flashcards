@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="半導体ダイオードの電流・電圧"><title>半導体ダイオードの電流・電圧</title><desc>設問に必要な条件と記号のみを示す模式図。解答式は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#286ca7"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" stroke="#d2e3ef" stroke-width="2" fill="#fff"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243e59" font-size="19"><text x="27" y="41" font-size="24" font-weight="700">半導体ダイオードの電流・電圧</text>
+<path d="M135 173H290 M430 173H619" stroke="#243e59" stroke-width="3.5"/>
+<rect x="290" y="126" width="140" height="94" rx="8" fill="#dcecf7" stroke="#243e59" stroke-width="3"/>
+<text x="360" y="181" font-size="23" text-anchor="middle">D</text>
+<path d="M176 134H271" stroke="#286ca7" stroke-width="3" marker-end="url(#arr)"/>
+<text x="196" y="121">ID</text><text x="128" y="209">アノード</text><text x="536" y="209">カソード</text>
+<text x="136" y="242">+</text><text x="610" y="244">−</text>
+<path d="M159 260H599" stroke="#286ca7" stroke-width="2"/>
+<text x="350" y="283" text-anchor="middle">印加電圧 VD</text>
+<text x="25" y="349" font-size="15" fill="#637a8f">順方向を正とする理想化モデル、温度T</text></g></svg>
