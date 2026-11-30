@@ -4,7 +4,7 @@
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現在134問（`den1-001`〜`den1-134`））
+- **共通問題の正本**: `questions.json` （現在146問（`den1-001`〜`den1-146`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-全134問：`questions.json`、回路図・模式図：`images/` 内の83点のSVG（ラプラス変換公式編で1点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全146問：`questions.json`、回路図・模式図：`images/` 内の91点のSVG（解法手順型で8点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -198,3 +198,20 @@ Firebase個人学習記録・メモや個人用問題差分は別ストレージ
 - 正誤履歴・メモ・個人用問題変更・Firebaseの同期先やセキュリティルール・応用情報用単語帳には書き込んでいない。
 
 **注意**：アプリの模擬DOMテストとデータ構造の検査はiPhone・iPad実機での表示・ログイン・同期・オフライン復旧テストを代替しない。
+
+## 2026-12-01｜解法手順型12問の追加と専用表示
+
+- 採用候補：解法パターン型候補 **No.1〜12の全12問**。
+- 新規ID：`den1-135`〜`den1-146`。**共通問題数146問**。
+- 各カードの問題表面は『解法方針・手順は？』という出題と、必要な条件を示す答えなしのSVG図。
+- 裏面は、**方針・STEP 1→STEP 2→STEP 3・到達する公式（KaTeX/LaTeX）・解説・成立条件・試験対策・出典区分**を独立した欄に分けて表示。
+- データ構造：既存フィールド `answer`（方針）、`answerLatex`（到達式の互換表現）、`explanation`、`point`、`origin`、`sourceType` に加えて、解法手順型だけに `methodSteps`（3要素文字列配列）、`methodFormula`、`methodFormulaLatex`、`conditions` を追加した。
+- `index.html` / `styles.css` / `app.js` に専用欄を実装。一般公式カード等の従来表示は維持する。問題管理の正本や学習履歴の保存キーは変更しない。
+- 新規SVG **8枚**。既存の図4枚も利用し、新規12問すべてに画像を登録。画像総数は **91枚**。
+- Service Workerのキャッシュを **denken1-theory-static-v13** に更新して、146問と全91枚の図、更新されたJavaScript/CSSをキャッシュ対象に含める。
+- 既存134問のID・問題文・解答・解説・図参照・出典は変更しておらず、保管済み問題・退役IDも変更なし。
+- 出典区分：一般原理および既存の公式を用いた**AIによる再構成の解法手順問題**。特定年度の過去問原題との直接対応は確認していない。
+- **関連論点との関係**：既存の公式単独カードと適用法則が同じものもあるが、新カードは複数の公式を選び解く順序を答えるカードとして独立させる。例：`den1-119`の浮遊中性点→`den1-141`で三相の電流・電力まで計算。
+- Firebase Authentication・Firestoreの接続先とアクセス制御、学習履歴、メモ、個人用問題差分、応用情報単語帳は変更しない。
+
+実機iPhone/iPadでの表示・ログイン・同期・オフライン復帰の最終検証は別途必要。
