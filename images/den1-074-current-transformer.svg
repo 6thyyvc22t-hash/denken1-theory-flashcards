@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" role="img" aria-labelledby="title desc">
+<title id="title">変流器CTの一次・二次巻線</title><desc id="desc">問題の条件と記号のみを示す模式図。答えの式は含まない。</desc><defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#23649d"/></marker></defs>
+<rect x="1" y="1" width="798" height="388" rx="18" fill="white" stroke="#d9e7f2" stroke-width="2"/>
+<g fill="#203851" font-family="Arial,'Noto Sans JP',sans-serif" font-size="19"><text x="25" y="41" font-size="24" font-weight="700">変流器CTの一次・二次巻線</text>
+<circle cx="370" cy="196" r="117" fill="#e5eff8" stroke="#203851" stroke-width="3"/>
+<circle cx="370" cy="196" r="64" fill="white" stroke="#203851" stroke-width="3"/>
+<path d="M99 194H641" stroke="#203851" stroke-width="6"/>
+<path d="M146 174H232" stroke="#23649d" stroke-width="3.5" marker-end="url(#ar)"/>
+<text x="111" y="154">一次電流 Ip</text>
+<path d="M290 84Q296 43 311 84" stroke="#23649d" stroke-width="2" fill="none"/><path d="M313 84Q319 43 334 84" stroke="#23649d" stroke-width="2" fill="none"/><path d="M336 84Q342 43 357 84" stroke="#23649d" stroke-width="2" fill="none"/><path d="M359 84Q365 43 380 84" stroke="#23649d" stroke-width="2" fill="none"/><path d="M382 84Q388 43 403 84" stroke="#23649d" stroke-width="2" fill="none"/><path d="M405 84Q411 43 426 84" stroke="#23649d" stroke-width="2" fill="none"/><path d="M428 84Q434 43 449 84" stroke="#23649d" stroke-width="2" fill="none"/><path d="M451 84Q457 43 472 84" stroke="#23649d" stroke-width="2" fill="none"/>
+<path d="M296 72V43H202V328H294" stroke="#203851" stroke-width="2.5" fill="none"/>
+<path d="M454 72V43H570V328H448" stroke="#203851" stroke-width="2.5" fill="none"/>
+<circle cx="371" cy="328" r="43" fill="white" stroke="#203851" stroke-width="3"/><text x="354" y="334">A</text>
+<path d="M294 328H329 M413 328H448" stroke="#203851" stroke-width="3"/>
+<text x="535" y="83">二次巻数 Ns</text><text x="546" y="307">二次電流 Is</text>
+<text x="24" y="362" fill="#516e84" font-size="15">理想変流器。一次巻数Np、二次巻数Ns</text></g></svg>
