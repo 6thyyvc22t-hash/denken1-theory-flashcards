@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-label="二端子回路の開放電圧・短絡電流"><title>二端子回路の開放電圧・短絡電流</title><desc>問題の条件と記号のみ。解答の式は含まない。</desc><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#3166a1"/></marker></defs><rect x="1" y="1" width="798" height="388" rx="20" fill="white" stroke="#d8e3ed" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#243750" font-size="21"><text x="24" y="40" font-size="24" font-weight="bold">二端子回路の開放電圧・短絡電流</text>
+<rect x="93" y="129" width="200" height="147" rx="7" fill="#eaf3fa" stroke="#243750" stroke-width="3"/>
+<text x="193" y="198" text-anchor="middle">線形二端子</text>
+<path d="M293 162H341 M293 244H341" stroke="#243750" stroke-width="3" fill="none"/>
+<circle cx="341" cy="162" r="6" fill="#243750"/><circle cx="341" cy="244" r="6" fill="#243750"/>
+<text x="313" y="116">開放</text><text x="357" y="210">Voc</text>
+<rect x="432" y="129" width="188" height="147" rx="7" fill="#eaf3fa" stroke="#243750" stroke-width="3"/>
+<text x="526" y="198" text-anchor="middle">線形二端子</text>
+<path d="M620 162H676V244H620" stroke="#243750" stroke-width="3" fill="none"/>
+<path d="M676 180V221" stroke="#3166a1" stroke-width="3" marker-end="url(#a)"/>
+<text x="681" y="203">Isc</text><text x="514" y="116">短絡</text>
+<text x="25" y="365" font-size="16" fill="#556b80">同一回路・同一端子で測定した Voc と Isc</text></g></svg>
