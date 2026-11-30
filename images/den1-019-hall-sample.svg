@@ -12,6 +12,7 @@
 <path d="M593 218H660" stroke="#1c3450" stroke-width="3" fill="none"/>
 <path d="M363 81V117" stroke="#cb553b" stroke-width="3" marker-end="url(#arrow)"/><text x="377" y="80" fill="#cb553b">磁束密度 B</text>
 <text x="367" y="167" text-anchor="middle">半導体</text>
+<text x="428" y="311" font-size="17">長さ方向の印加電圧 V</text>
 <path d="M242 114V76H490V114" stroke="#1660ac" stroke-width="2" fill="none"/><text x="364" y="67" text-anchor="middle">長さ L</text>
 <text x="189" y="208">幅 W</text><text x="594" y="262">厚さ t</text>
 <path d="M274 217L261 264 M532 185L553 266" stroke="#cb553b" stroke-width="2" fill="none"/>
