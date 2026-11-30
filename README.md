@@ -4,7 +4,7 @@
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現時点で1問 `den1-001`「不平衡三相回路のY-Δ変換」）
+- **共通問題の正本**: `questions.json` （現在21問（`den1-001`〜`den1-021`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-初期問題：`questions.json`、回路図：`images/den1-001-y-delta.svg`。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全21問：`questions.json`、回路図・模式図：`images/` 内の13点のSVG（うち新規12点）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -76,3 +76,23 @@ iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が
 ## 2026-11-30：苦手問題優先モード
 
 応用情報版の最新 `app.js` の実装を参考に、`wrong-count`（累積不正解回数の降順）と `low-accuracy`（正答率の昇順）を追加。学習途中で採点・クラウド同期が行われても同一周回の並び順を固定し、周回の最後から次へ進んだ時点で再計算します。採点0回の問題は、正答率順で学習済みの後に配置します。既存の `questions.json`、Firebaseデータ、メモ、成績は変更していません。
+
+## 2026-11-30：選択された20問を登録
+
+選択された候補番号：**4、5、6、7、8、9、12、14、15、18、19、20、21、22、23、24、27、28、29、30**（20問）。
+
+新規カードID：`den1-002`〜`den1-021`。公開問題は合計**21問**（既存の `den1-001` は無変更）。
+
+- 静電界：2問追加
+- 磁界・磁気回路：4問追加
+- 回路網定理：1問追加
+- 三相交流：2問追加
+- 過渡・ラプラス・分布定数：5問追加
+- 電子回路：2問追加
+- 電気・電子計測：4問追加
+
+問題の表面に正答を載せない**12枚の新規SVG図**を作成し、該当カードの `image` フィールドに設定（複数カードで図を共有するため、図付きの新規カードは16問）。旧図1枚と合わせて合計13枚の画像をキャッシュ対象にしています。
+
+正答・LaTeX・解説・成立条件・試験ポイント・出典情報をカードごとに格納。出典は添付参考書の該当テーマに関する関連論点で、**いずれも原題そのままの転載ではなくAIによる公式・解法の再構成**です。公式補足を含み、文献のページは厳密な一対一の原題出典を意味しません。
+
+`questions.json` 以外の成績・メモ・Firebase個人用差分データ、応用情報用リポジトリは変更していません。公開問題のIDを置き換えないため、既存の採点・メモの参照先も維持しています。
