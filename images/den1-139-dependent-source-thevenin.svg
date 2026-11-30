@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-labelledby="title desc"><title id="title">従属電源を含む二端子回路</title><desc id="desc">問題の条件だけを表した模式図。解答式や解法の手順は表示していない。</desc><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L8 4.5L0 9Z" fill="#2266a5"/></marker></defs><rect x="1" y="1" width="798" height="398" rx="17" fill="white" stroke="#d8e6f1" stroke-width="2"/><g font-family="Arial,'Noto Sans JP',sans-serif" fill="#233c54" font-size="19"><text x="22" y="42" font-weight="700" font-size="23">従属電源を含む二端子回路</text>
+<path d="M137 110H224 M299 110H395 M497 110H629 M137 110V159 M137 232V302H629V230" fill="none" stroke="#233c54" stroke-width="4"/>
+<circle cx="137" cy="195" r="36" fill="white" stroke="#233c54" stroke-width="3"/>
+<text x="127" y="187">+</text><text x="128" y="218">−</text>
+<text x="72" y="198">独立電源</text>
+<rect x="224" y="95" width="75" height="30" fill="#e4f1fb" stroke="#233c54" stroke-width="3"/>
+<text x="250" y="87">R</text>
+<path d="M446 154L496 194L446 234L396 194Z" fill="#fff1e7" stroke="#cc7346" stroke-width="3"/>
+<path d="M446 110V154 M446 234V302" stroke="#233c54" stroke-width="4"/>
+<text x="429" y="201">◇</text>
+<text x="507" y="190">従属電源</text>
+<circle cx="629" cy="110" r="6" fill="#2266a5"/><circle cx="629" cy="302" r="6" fill="#2266a5"/>
+<text x="650" y="115">a</text><text x="650" y="307">b</text>
+<text x="579" y="79">出力端子</text>
+<text x="20" y="370" fill="#61768a" font-size="15">素子の値や制御関係が与えられる線形回路。端子 a-b の等価回路を考える</text></g></svg>
