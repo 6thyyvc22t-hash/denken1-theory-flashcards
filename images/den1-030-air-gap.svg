@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="空隙を含む磁気回路"><title>空隙を含む磁気回路</title><desc>設問の状態を示す図。答えの式や数値は含まない。</desc><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#30649b"/></marker></defs><rect x="2" y="2" width="756" height="376" rx="18" fill="#ffffff" stroke="#e0e8ef" stroke-width="2"/><g fill="#243953" font-family="Arial,'Noto Sans JP','Hiragino Sans',sans-serif" font-size="20"><text x="24" y="40" font-weight="700" font-size="24">空隙を含む磁気回路</text>
+<path d="M235 92H526V288H235Z M304 161V218H457V161Z" fill-rule="evenodd" fill="#e9f2fb" stroke="#243953" stroke-width="4"/>
+<rect x="375" y="87" width="34" height="12" fill="#ffffff"/>
+<path d="M375 81V69 M409 81V69 M375 69H409" stroke="#bb5a42" stroke-width="2" fill="none"/>
+<text x="389" y="62" fill="#bb5a42">g</text>
+<path d="M247 119L305 119" stroke="#30649b" stroke-width="3" marker-end="url(#arr)"/>
+<text x="240" y="333">断面積 S</text><text x="482" y="331">磁心</text><text x="519" y="131">空隙</text>
+<text x="26" y="352" font-size="15" fill="#58708b">空隙の透磁率 μ₀、漏れ・広がりを無視</text></g></svg>
