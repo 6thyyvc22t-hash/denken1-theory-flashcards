@@ -1,5 +1,5 @@
-const CACHE='denken1-theory-static-v4';
-const SHELL=['./','./index.html','./styles.css?v=den1-20261130-ranking','./app.js?v=den1-20261130-ranking','./questions.json','./cloud-sync.js','./memo-sync.js','./deck-sync.js','./images/den1-001-y-delta.svg'];
+const CACHE='denken1-theory-static-v5';
+const SHELL=["./","./index.html","./styles.css?v=den1-20261130-ranking","./app.js?v=den1-20261130-ranking","./questions.json","./cloud-sync.js","./memo-sync.js","./deck-sync.js","./images/den1-001-y-delta.svg","./images/den1-002-isolated-sphere.svg","./images/den1-005-straight-wire.svg","./images/den1-006-magnetic-circuit.svg","./images/den1-007-inductor.svg","./images/den1-009-three-phase-rotation.svg","./images/den1-010-delta-currents.svg","./images/den1-011-rl-step.svg","./images/den1-014-line-rlgc.svg","./images/den1-015-reflection.svg","./images/den1-016-opamp.svg","./images/den1-018-capacitor-divider.svg","./images/den1-019-hall-sample.svg"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('denken1-theory-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||new URL(event.request.url).origin!==self.location.origin)return;
