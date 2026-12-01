@@ -4,7 +4,7 @@
 
 - **公開先**: https://6thyyvc22t-hash.github.io/denken1-theory-flashcards/
 - **GitHub**: https://github.com/6thyyvc22t-hash/denken1-theory-flashcards
-- **共通問題の正本**: `questions.json` （現在146問（`den1-001`〜`den1-146`））
+- **共通問題の正本**: `questions.json` （現在158問（`den1-001`〜`den1-158`））
 - **専用Firebaseプロジェクト**: `denken1-theory-sync`
 - **原本**: https://github.com/6thyyvc22t-hash/ap-flashcards
 - **引継ぎ仕様**: https://github.com/6thyyvc22t-hash/my-knowledge-base/blob/main/ai-prompts/reusable-flashcard-app-handoff.md
@@ -54,7 +54,7 @@ FirebaseのWebアプリ設定は専用 `firebase-config.json` に登録済み。
 
 GitHub Pages: Settings → Pages → Deploy from branch → main / (root)。
 
-全146問：`questions.json`、回路図・模式図：`images/` 内の91点のSVG（解法手順型で8点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
+全158問：`questions.json`、回路図・模式図：`images/` 内の102点のSVG（解法手順型第2弾で11点追加）。公開版の追加・修正はGitHubの正本を直接更新する方式です。個人用編集結果を共通版に上書きしないでください。
 
 iPhone / iPad のSafariで公開URLを開き、「ホーム画面に追加」が可能です。ChatGPT内のHTMLプレビューではJavaScriptが無効になる場合があるので、Safariの公開URLを使います。
 
@@ -215,3 +215,17 @@ Firebase個人学習記録・メモや個人用問題差分は別ストレージ
 - Firebase Authentication・Firestoreの接続先とアクセス制御、学習履歴、メモ、個人用問題差分、応用情報単語帳は変更しない。
 
 実機iPhone/iPadでの表示・ログイン・同期・オフライン復帰の最終検証は別途必要。
+
+## 2026-12-01｜解法手順型第2弾12問（No.1〜12）
+
+- 採用：**No.1〜12の全12問**。新規ID `den1-147`〜`den1-158`。**合計158問**、次回IDは `den1-159`。
+- カード表面：問題の条件と「解法方針・手順は？」、必要に応じて答えを示さないSVG図。
+- カード裏面：解法方針 `answer`、3段階 `methodSteps`、到達式 `methodFormula` / `methodFormulaLatex`、通常のLaTeX `answerLatex`、解説 `explanation`、成立条件 `conditions`、試験対策 `point`、出典 `origin` と `sourceType`。
+- 新規SVG図 **11枚**（新規12問中11問に紐付け）。既存SVGは変更なし。図の合計は **102枚**。
+- `sw.js` は `denken1-theory-static-v14` に更新し、全158問と102枚のSVG図をオフラインキャッシュ対象に追加。
+- 従来の問題と関連する公式でも、解く順番・適用場面が異なるものを選択。例：単一誘電体球形容量（`den1-076`）→2層容量、長いソレノイド（`den1-059`）→有限長積分、不平衡Y（`den1-141`）→不平衡Δ、反射係数（`den1-015`）→線路入力インピーダンス。
+- **出典区分**は「一般原理のAI再構成・解法手順型」。参考書・過去問原題の年度や問番号との直接対応は未確認であり、原題の転載ではない。
+- GitHub上の既存146問はID・本文・正答・解説・図参照などのデータを変更せず保持。個人用保管カード・退役IDも変更なし。Firebaseの認証、学習履歴、メモ、個人用変更、応用情報用リポジトリには触れていない。
+- アプリの3ステップ専用UIは前回実装済みのものを継続利用。新規カードのみに対応する独立した表示領域を再利用するため、アプリ本体の変更はなし。
+
+注意：GitHub上の検証とコード上の表示テストは、iPhone/iPadの実機表示や複数端末同期・オフライン復帰を保証しない。
